@@ -1,0 +1,155 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lalita One', cursive;
+}
+
+body {
+    background: #000;
+    min-height: 200vh;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: .6s;
+    padding: 40px 100px;
+
+    z-index: 100000;
+}
+
+header.sticky {
+    padding: 5px 100px;
+    background: #fff;
+}
+
+header .logo {
+    position: relative;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+    font-size: 2em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: .6s;
+}
+
+header ul {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header ul li {
+    position: relative;
+    list-style: none;
+}
+
+header ul li a {
+    position: relative;
+    margin: 0 15px;
+    text-decoration: none;
+    color: #fff;
+    letter-spacing: 2px;
+    font-weight: 500px;
+    transition: .6s;
+}
+
+.banner {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.9)), url(1.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.sci {
+    position: relative;
+    display: flex;
+}
+
+.sci li {
+    list-style: none;
+}
+
+.sci li::before {
+    content: attr(data-text);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,calc(-50% + 120px));
+    font-size: 14vh;
+    pointer-events: none;
+    font-weight: 700;
+    transition: .5s;
+    opacity: 0;
+    color: #fff;
+}
+
+.sci li:hover::before {
+    opacity: 0.1;
+    transform: translate(-50%,calc(-50% + 150px));
+}
+
+.sci li a {
+    position: relative;
+    display: inline-block;
+    width: 120px;
+    height: 120px;
+    background: #00000023;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    text-decoration: none;
+    margin: 40px;
+    font-size: 4em;
+    transform-style: preserve-3d;
+    perspective: 500px;
+    box-shadow: 0 25px 35px rgba(255,255,255,0.4);
+    transition: background 0.25s;
+}
+
+.sci li a:hover.facebook {
+    background: rgba(0, 0, 255, 0.288);
+}
+
+.sci li a:hover.instagram {
+    background: rgba(255, 0, 179, 0.288);
+}
+
+.sci li a:hover.twitter {
+    background: rgba(0, 60, 255, 0.288);
+}
+
+.sci li a:hover.youtube {
+    background: rgba(255, 0, 0, 0.288);
+}
+
+.sci li a .fa {
+    transition: .25s;
+    pointer-events: none;
+}
+
+.sci li a:hover .fa {
+    color: #ffffff4d;
+}
+
+header.sticky .logo,
+header.sticky ul li a {
+    color: #000;
+}
+

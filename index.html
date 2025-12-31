@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coding with Raja</title>
+    <!-- link css  -->
+    <link rel="stylesheet" href="style.css">
+    <!-- font awsome  -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+       <!-- .......................header.........  -->
+
+       <header>
+        <a href="#" class="logo">Sticky Navbar</a>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Team</a></li>
+            <li><a href="#">Protfolio</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+       </header>
+       <!-- ...................section ..................  -->
+
+
+       <section class="banner">
+        <ul class="sci">
+               <li data-text="Facebook">
+              <a href="#" class="facebook"><i class="fa-brands fa-facebook fa-beat" style="color: #1e00ff;"></i></a>
+               </li>
+
+                 
+              <li data-text="Instagram">
+                <a href="#" class="instagram"><i class="fa-brands fa-instagram fa-beat" style="color: #ff00dd;"></i></a>
+             </li>
+         
+                <li data-text="Twitter">
+                <a href="#" class="twitter"><i class="fa-brands fa-twitter fa-beat" style="color: #005eff;"></i></a>
+               </li>
+
+               <li data-text="Youtube">
+                <a href="#" class="youtube"><i class="fa-brands fa-youtube fa-beat" style="color: #ff0000;"></i></a>
+               </li>
+            </ul>
+       </section>
+  <!-- ............................. script.................  -->
+    
+  <script type="text/javascript">
+    window.addEventListener('scroll', function() {
+      var header = document.querySelector("header");
+      header.classList.toggle("sticky", window.scrollY > 0 );
+    })
+    
+  </script>
+
+</body>
+</html>
